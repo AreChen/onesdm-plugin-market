@@ -66,7 +66,7 @@
     {
       "id": "bittorrent",
       "repository": "AreChen/onesdm-plugin-bittorrent",
-      "version": "0.1.4",
+      "version": "0.1.6",
       "category": "torrents",
       "name": {
         "en": "BitTorrent",
@@ -84,20 +84,20 @@
       ],
       "artifacts": {
         "linux-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.4/ndm-bittorrent-0.1.4-linux-x86_64.zip",
-          "sha256": "192ab2e4a4c7edaba589adee06cab7c4528688ce89bad8f6ef17c8f03d30eb06"
+          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.6/ndm-bittorrent-0.1.6-linux-x86_64.zip",
+          "sha256": "f7124c7c4020a397b68dd625161c318246fc98be4179cf942ee9373e0eb3043d"
         },
         "macos-aarch64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.4/ndm-bittorrent-0.1.4-macos-aarch64.zip",
-          "sha256": "c385924869f9e9135e7a6d2a02e12b434c48c56ce9e938d160e05da4caa19d04"
+          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.6/ndm-bittorrent-0.1.6-macos-aarch64.zip",
+          "sha256": "4961268935c9c4b8366c9c31a0dccdce3cd5ba4c5b5deb0e004d82e19feadb8e"
         },
         "macos-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.4/ndm-bittorrent-0.1.4-macos-x86_64.zip",
-          "sha256": "9966ee34e99dd5379519f67aeb0c40db66fc6b726effb7d5bd307f7d290a893c"
+          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.6/ndm-bittorrent-0.1.6-macos-x86_64.zip",
+          "sha256": "afbf11299b988837e062b5e6b7025bc9a1007b4471ec925e3663abf12e0d1a01"
         },
         "windows-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.4/ndm-bittorrent-0.1.4-windows-x86_64.zip",
-          "sha256": "33a9b503bb59ffe61171772ff3d5746bea364ba29af557cb79d381fc3cf19ffd"
+          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.6/ndm-bittorrent-0.1.6-windows-x86_64.zip",
+          "sha256": "a18ab20217262409cc1f7c99621a608f632ebc5789dc12893026efcdb0cc2048"
         }
       }
     },
