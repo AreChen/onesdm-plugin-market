@@ -24,7 +24,7 @@
     {
       "id": "bittorrent",
       "repository": "AreChen/onesdm-plugin-bittorrent",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "category": "torrents",
       "name": {"en": "BitTorrent", "zh": "BitTorrent"},
       "description": {"en": "Download magnet links and .torrent files with librqbit.", "zh": "使用 librqbit 下载磁力链接和 .torrent 种子。"},
