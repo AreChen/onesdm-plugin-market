@@ -18,14 +18,15 @@ serve to users.
 
 Add the engine release repository and stable plugin ID to the `plugins` list
 in [sources.json](sources.json). Give the entry a `name` and `description`
-with a required English `en` string and an optional Simplified Chinese
-`zh` string. NDM uses English when the Chinese string is missing or empty.
+with a required English `en` string. The other supported keys are `zh`,
+`zh-Hant`, `ja`, `ko`, `es`, `pt-BR`, `fr` and `de`. OnesDM uses English when
+the selected translation is missing or empty.
 
 Set `category` to a key from the `categories` object in the same file.
-Each category has bilingual labels with the same fallback. New categories
+Each category has localized labels with the same fallback. New categories
 can be defined here. An optional `keywords` array can include protocol
-abbreviations and search terms in either language. Search also covers the
-plugin ID, both translations and both category labels.
+abbreviations and search terms in any language. Search also covers the
+plugin ID, listing translations and category labels.
 
 Use `release_metadata` to override `name`, `description`, or `keywords` for
 an exact package version. This lets a published package keep its matching
@@ -40,10 +41,11 @@ Each platform entry points to the verified package.
 ## 上架与多语言
 
 在 [sources.json](sources.json) 的 `plugins` 中填写固定的插件 ID 和发布仓库。
-`name` 和 `description` 支持 `en` 与 `zh`，省略或留空中文时显示英文。
-`category` 引用同一文件中 `categories` 的分类 ID，分类标签也支持中英文。
-可通过 `keywords` 添加中英文搜索词和协议简称。搜索还会匹配插件 ID、
-两种语言的名称和描述，以及分类标签。
+`name` 和 `description` 的 `en` 必填，还可填写 `zh`、`zh-Hant`、`ja`、`ko`、`es`、
+`pt-BR`、`fr`、`de`，省略或留空对应译文时显示英文。
+`category` 引用同一文件中 `categories` 的分类 ID，分类标签使用同样的多语言格式。
+可通过 `keywords` 添加各语言的搜索词和协议简称。搜索还会匹配插件 ID、
+各语言的名称和描述，以及分类标签。
 
 `release_metadata` 可按精确版本覆盖名称、描述和关键词。准备新版本时，
 已发布的安装包会使用对应版本的市场文案。

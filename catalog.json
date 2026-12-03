@@ -3,30 +3,65 @@
   "categories": {
     "video-audio": {
       "en": "Video & audio",
-      "zh": "视频与音频"
+      "zh": "视频与音频",
+      "zh-Hant": "影片與音訊",
+      "ja": "動画と音声",
+      "ko": "동영상 및 오디오",
+      "es": "Vídeo y audio",
+      "pt-BR": "Vídeo e áudio",
+      "fr": "Vidéo et audio",
+      "de": "Video und Audio"
     },
     "torrents": {
       "en": "Torrents",
-      "zh": "种子与磁力"
+      "zh": "种子与磁力",
+      "zh-Hant": "種子與磁力",
+      "ja": "トレント",
+      "ko": "토렌트",
+      "es": "Torrents",
+      "pt-BR": "Torrents",
+      "fr": "Torrents",
+      "de": "Torrents"
     },
     "ai": {
       "en": "AI & automation",
-      "zh": "AI 与自动化"
+      "zh": "AI 与自动化",
+      "zh-Hant": "AI 與自動化",
+      "ja": "AI と自動化",
+      "ko": "AI 및 자동화",
+      "es": "IA y automatización",
+      "pt-BR": "IA e automação",
+      "fr": "IA et automatisation",
+      "de": "KI und Automatisierung"
     }
   },
   "plugins": [
     {
       "id": "yt-dlp",
       "repository": "AreChen/onesdm-plugin-yt-dlp",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "category": "video-audio",
       "name": {
         "en": "Media Downloader",
-        "zh": "流媒体下载"
+        "zh": "流媒体下载",
+        "zh-Hant": "流媒體下載",
+        "ja": "メディアダウンローダー",
+        "ko": "미디어 다운로더",
+        "es": "Descargador multimedia",
+        "pt-BR": "Baixador de mídia",
+        "fr": "Téléchargeur multimédia",
+        "de": "Medien-Downloader"
       },
       "description": {
         "en": "Download videos, audio, and playlists from YouTube, Bilibili, TikTok, and other sites with yt-dlp.",
-        "zh": "使用 yt-dlp 下载 YouTube、Bilibili、抖音、TikTok 等网站的视频、音频和播放列表。"
+        "zh": "使用 yt-dlp 下载 YouTube、Bilibili、抖音、TikTok 等网站的视频、音频和播放列表。",
+        "zh-Hant": "使用 yt-dlp 下載 YouTube、Bilibili、抖音、TikTok 等網站的影片、音訊和播放列表。",
+        "ja": "yt-dlp で YouTube、Bilibili、TikTok などの動画、音声、プレイリストをダウンロードします。",
+        "ko": "yt-dlp로 YouTube, Bilibili, TikTok 등에서 동영상, 오디오, 재생목록을 다운로드합니다.",
+        "es": "Descarga vídeos, audio y listas de YouTube, Bilibili, TikTok y otros sitios con yt-dlp.",
+        "pt-BR": "Baixe vídeos, áudios e playlists do YouTube, Bilibili, TikTok e outros sites com yt-dlp.",
+        "fr": "Télécharge vidéos, audio et listes de YouTube, Bilibili, TikTok et d’autres sites avec yt-dlp.",
+        "de": "Videos, Audio und Wiedergabelisten von YouTube, Bilibili, TikTok und weiteren Websites mit yt-dlp herunterladen."
       },
       "keywords": [
         "yt-dlp",
@@ -46,35 +81,49 @@
       ],
       "artifacts": {
         "linux-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-yt-dlp/releases/download/v0.2.3/ndm-yt-dlp-0.2.3-linux-x86_64.zip",
-          "sha256": "9690c290f8b32e5fd184a5cff561b028377643374407091f98fa2d3b281a0deb"
+          "url": "https://github.com/AreChen/onesdm-plugin-yt-dlp/releases/download/v0.2.4/ndm-yt-dlp-0.2.4-linux-x86_64.zip",
+          "sha256": "cd4501cfc87890560c1a5661be61217aa1da4c9819cdcf59b98f71e1acc04f7b"
         },
         "macos-aarch64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-yt-dlp/releases/download/v0.2.3/ndm-yt-dlp-0.2.3-macos-aarch64.zip",
-          "sha256": "722a189e54a848eaac1b73b9ad25dcaf1bff6f9676b0873413ecd2c72f32c732"
+          "url": "https://github.com/AreChen/onesdm-plugin-yt-dlp/releases/download/v0.2.4/ndm-yt-dlp-0.2.4-macos-aarch64.zip",
+          "sha256": "22a291889d636d6f713683c4d6bcda9a5fb378efdcd12e9b45a94a9eaae5d717"
         },
         "macos-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-yt-dlp/releases/download/v0.2.3/ndm-yt-dlp-0.2.3-macos-x86_64.zip",
-          "sha256": "23de9967146e99b1950d09e25f9995c19e7b7e07aa3c1a6c950d12c50564fcc0"
+          "url": "https://github.com/AreChen/onesdm-plugin-yt-dlp/releases/download/v0.2.4/ndm-yt-dlp-0.2.4-macos-x86_64.zip",
+          "sha256": "fb917f046181c65211a8b7314988580ff953fc96d022be116dc5eaa691821ae0"
         },
         "windows-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-yt-dlp/releases/download/v0.2.3/ndm-yt-dlp-0.2.3-windows-x86_64.zip",
-          "sha256": "f52489ef6a02a40e5872e288c1590584f08a2612caea5e6c7a37a20058fd8bd7"
+          "url": "https://github.com/AreChen/onesdm-plugin-yt-dlp/releases/download/v0.2.4/ndm-yt-dlp-0.2.4-windows-x86_64.zip",
+          "sha256": "fa4fc32d86e9f7b9f314348c4a4cd7e8b91b0cf32fe0d6e073c2956c8fe441d0"
         }
       }
     },
     {
       "id": "bittorrent",
       "repository": "AreChen/onesdm-plugin-bittorrent",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "category": "torrents",
       "name": {
         "en": "BitTorrent",
-        "zh": "BitTorrent"
+        "zh": "BitTorrent",
+        "zh-Hant": "BitTorrent",
+        "ja": "BitTorrent",
+        "ko": "BitTorrent",
+        "es": "BitTorrent",
+        "pt-BR": "BitTorrent",
+        "fr": "BitTorrent",
+        "de": "BitTorrent"
       },
       "description": {
         "en": "Download magnet links and .torrent files with librqbit.",
-        "zh": "使用 librqbit 下载磁力链接和 .torrent 种子。"
+        "zh": "使用 librqbit 下载磁力链接和 .torrent 种子。",
+        "zh-Hant": "使用 librqbit 下載磁力連結和 .torrent 種子。",
+        "ja": "librqbit でマグネットリンクと .torrent ファイルをダウンロードします。",
+        "ko": "librqbit로 마그넷 링크와 .torrent 파일을 다운로드합니다.",
+        "es": "Descarga enlaces magnet y archivos .torrent con librqbit.",
+        "pt-BR": "Baixe links magnet e arquivos .torrent com librqbit.",
+        "fr": "Télécharge les liens magnet et fichiers .torrent avec librqbit.",
+        "de": "Magnetlinks und .torrent-Dateien mit librqbit herunterladen."
       },
       "keywords": [
         "BT",
@@ -84,35 +133,49 @@
       ],
       "artifacts": {
         "linux-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.6/ndm-bittorrent-0.1.6-linux-x86_64.zip",
-          "sha256": "f7124c7c4020a397b68dd625161c318246fc98be4179cf942ee9373e0eb3043d"
+          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.7/ndm-bittorrent-0.1.7-linux-x86_64.zip",
+          "sha256": "d774b08069e4d4d65669eef3c75d06e37c2fb43086c888008d82a6ce144aecd5"
         },
         "macos-aarch64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.6/ndm-bittorrent-0.1.6-macos-aarch64.zip",
-          "sha256": "4961268935c9c4b8366c9c31a0dccdce3cd5ba4c5b5deb0e004d82e19feadb8e"
+          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.7/ndm-bittorrent-0.1.7-macos-aarch64.zip",
+          "sha256": "445d701722d09dda078be9cb856b0923f63918f053741eefea206b2eb9f2af02"
         },
         "macos-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.6/ndm-bittorrent-0.1.6-macos-x86_64.zip",
-          "sha256": "afbf11299b988837e062b5e6b7025bc9a1007b4471ec925e3663abf12e0d1a01"
+          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.7/ndm-bittorrent-0.1.7-macos-x86_64.zip",
+          "sha256": "99e57c20ee71862ef70e0b2cdf9af3aed6402eff877ecefdbd5780961af291d8"
         },
         "windows-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.6/ndm-bittorrent-0.1.6-windows-x86_64.zip",
-          "sha256": "a18ab20217262409cc1f7c99621a608f632ebc5789dc12893026efcdb0cc2048"
+          "url": "https://github.com/AreChen/onesdm-plugin-bittorrent/releases/download/v0.1.7/ndm-bittorrent-0.1.7-windows-x86_64.zip",
+          "sha256": "eea394894461cd76c62406989ca93139d5ad33d28111b6b1caec45463e697aa5"
         }
       }
     },
     {
       "id": "character",
       "repository": "AreChen/onesdm-plugin-character",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "category": "ai",
       "name": {
         "en": "Download Characters",
-        "zh": "下载角色"
+        "zh": "下载角色",
+        "zh-Hant": "下載角色",
+        "ja": "ダウンロードプロファイル",
+        "ko": "다운로드 프로필",
+        "es": "Perfiles de descarga",
+        "pt-BR": "Perfis de download",
+        "fr": "Profils de téléchargement",
+        "de": "Download-Profile"
       },
       "description": {
         "en": "Create reusable download profiles with AI. Save the engine, device User-Agent, language, and destination. Requires OnesDM 0.9.0 or later.",
-        "zh": "用 AI 创建可复用的下载角色，保存下载引擎、设备 UA、语言和目录。需要 OnesDM 0.9.0 或更新版本。"
+        "zh": "用 AI 创建可复用的下载角色，保存下载引擎、设备 UA、语言和目录。需要 OnesDM 0.9.0 或更新版本。",
+        "zh-Hant": "透過 AI 建立可重複使用的下載角色，儲存引擎、裝置 User-Agent、語言和儲存位置。需要 OnesDM 0.9.0 或更新版本。",
+        "ja": "AI で再利用可能なダウンロードプロファイルを作成します。エンジン、端末の User-Agent、言語、保存先を保存できます。OnesDM 0.9.0 以降が必要です。",
+        "ko": "AI로 재사용할 수 있는 다운로드 프로필을 만듭니다. 엔진, 기기 User-Agent, 언어, 저장 위치를 저장합니다. OnesDM 0.9.0 이상이 필요합니다.",
+        "es": "Crea perfiles de descarga reutilizables con IA. Guarda el motor, el User-Agent del dispositivo, el idioma y el destino. Requiere OnesDM 0.9.0 o posterior.",
+        "pt-BR": "Crie perfis de download reutilizáveis com IA. Salve o mecanismo, o User-Agent do dispositivo, o idioma e o destino. Requer o OnesDM 0.9.0 ou posterior.",
+        "fr": "Créez des profils de téléchargement réutilisables avec l’IA. Enregistrez le moteur, le User-Agent de l’appareil, la langue et la destination. Nécessite OnesDM 0.9.0 ou une version ultérieure.",
+        "de": "Erstellen Sie mit KI wiederverwendbare Download-Profile. Speichern Sie Engine, Geräte-User-Agent, Sprache und Zielordner. Erfordert OnesDM 0.9.0 oder neuer."
       },
       "keywords": [
         "AI",
@@ -126,20 +189,20 @@
       ],
       "artifacts": {
         "linux-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-character/releases/download/v0.1.0/onesdm-plugin-character-0.1.0.zip",
-          "sha256": "adb23f03fee2b4ca0b7071c4bfd563edc9a09bb678e8b56431058a0ba8c189a2"
+          "url": "https://github.com/AreChen/onesdm-plugin-character/releases/download/v0.1.1/onesdm-plugin-character-0.1.1.zip",
+          "sha256": "3607373f93b770cf9b16bb2226fb9293dc90957662f2f5810270431f938c5c01"
         },
         "macos-aarch64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-character/releases/download/v0.1.0/onesdm-plugin-character-0.1.0.zip",
-          "sha256": "adb23f03fee2b4ca0b7071c4bfd563edc9a09bb678e8b56431058a0ba8c189a2"
+          "url": "https://github.com/AreChen/onesdm-plugin-character/releases/download/v0.1.1/onesdm-plugin-character-0.1.1.zip",
+          "sha256": "3607373f93b770cf9b16bb2226fb9293dc90957662f2f5810270431f938c5c01"
         },
         "macos-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-character/releases/download/v0.1.0/onesdm-plugin-character-0.1.0.zip",
-          "sha256": "adb23f03fee2b4ca0b7071c4bfd563edc9a09bb678e8b56431058a0ba8c189a2"
+          "url": "https://github.com/AreChen/onesdm-plugin-character/releases/download/v0.1.1/onesdm-plugin-character-0.1.1.zip",
+          "sha256": "3607373f93b770cf9b16bb2226fb9293dc90957662f2f5810270431f938c5c01"
         },
         "windows-x86_64": {
-          "url": "https://github.com/AreChen/onesdm-plugin-character/releases/download/v0.1.0/onesdm-plugin-character-0.1.0.zip",
-          "sha256": "adb23f03fee2b4ca0b7071c4bfd563edc9a09bb678e8b56431058a0ba8c189a2"
+          "url": "https://github.com/AreChen/onesdm-plugin-character/releases/download/v0.1.1/onesdm-plugin-character-0.1.1.zip",
+          "sha256": "3607373f93b770cf9b16bb2226fb9293dc90957662f2f5810270431f938c5c01"
         }
       }
     }

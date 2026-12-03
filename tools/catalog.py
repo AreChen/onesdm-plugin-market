@@ -76,9 +76,8 @@ def valid_text(text, limit):
 
 
 def valid_localized(text, limit):
-    chinese = text.get("zh", "")
-    return valid_text(text["en"], limit) and (
-        chinese == "" or valid_text(chinese, limit)
+    return isinstance(text, dict) and valid_text(text.get("en"), limit) and all(
+        value == "" or valid_text(value, limit) for value in text.values()
     )
 
 
